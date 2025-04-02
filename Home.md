@@ -2,7 +2,7 @@
 
 ## Docker
 ### Inleiding
-    - Docker is een open-source platform waarop men gemakkelijk containers kan opbouwen, delen en opstarten.
+    Docker is een open-source platform waarop men gemakkelijk containers kan opbouwen, delen en opstarten.
       
 ### Installatie
 ### Basiscommando's
