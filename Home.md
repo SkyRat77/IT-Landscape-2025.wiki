@@ -74,6 +74,8 @@ _Voorbeeld Dockerfile_
 Met Docker Compose kunnen verschillende services, netwerkinstellingen, volumes en andere configuratie-opties worden gespecificeerd, waardoor het eenvoudiger wordt om complexe applicatiestacks te bouwen en te implementeren.
 - docker-compose.yml: is een [YAML](https://en.wikipedia.org/wiki/YAML) configuratie bestand dat de services, netwerk settings, volumes en andere configuratie opties van jouw applicaties definieert.
 
+_YAML link gaat naar de Engelstalige pagina, de Nederlandstalige pagina is gebrekkig aan informatie zie: [YAML](https://nl.wikipedia.org/wiki/YAML)_
+
 _Voorbeeld yml_
 
 ![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/d83baae9-05e2-45c9-a710-caa4ddb5d798)
