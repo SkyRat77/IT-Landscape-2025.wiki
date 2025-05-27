@@ -64,10 +64,18 @@ _2 voorbeelden van een container in detached mode_
 ### Dockerfile
 - Een Dockerfile is een tekstbestand met instructies voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de image te maken die nodig is om de applicatie in een container uit te voeren.
 
-_Example Dockerfile_
+_Voorbeeld Dockerfile_
 ***
 
 ![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
 ***
-### Dockercompose
+### Docker compose
+- Docker compose is een tool waarmee men simpel multi-container aplicaties kan aanmaken en beheren door het gebruik van een YAML-config file.
+Met Docker Compose kunnen verschillende services, netwerkinstellingen, volumes en andere configuratie-opties worden gespecificeerd, waardoor het eenvoudiger wordt om complexe applicatiestacks te bouwen en te implementeren.
+- docker-compose.yml: is een [YAML](https://en.wikipedia.org/wiki/YAML) configuratie bestand dat de services, netwerk settings, volumes en andere configuratie opties van jouw applicaties definieert.
+
+_Voorbeeld yml_
+
+![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/d83baae9-05e2-45c9-a710-caa4ddb5d798)
+
 ## CMS (Content Management System)
