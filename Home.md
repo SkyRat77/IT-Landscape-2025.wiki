@@ -17,5 +17,11 @@ Een Docker-image kan vervolgens worden gestart. Een gestarte image staat dan bek
 ### Basiscommando's
 ### Dockerfile
 - Een Dockerfile is een tekstbestand met instructies voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de image te maken die nodig is om de applicatie in een container uit te voeren.
+
+_Example Dockerfile_
+***
+
+![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
+***
 ### Dockercompose
 ## CMS (Content Management System)
