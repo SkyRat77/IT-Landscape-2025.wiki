@@ -49,6 +49,11 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 - Docker run: Maakt een nieuw container aan en start het op.
 - -d: opent in detached mode (in de achtergrond)
 - -p: De poort die word gebruikt, bv. -p80:80.
+- Docker ps: toont alle containers die aan het runnen zijn
+- Docker ps --all: toont alle containers, ook die dat niet runnen.
+- Docker stop: stopt de container (de container-id moet worden meegegeven)
+- Docker rm: verwijderd een container (de container-id moet worden meegegeven, werkt alleen met gestopte containers)
+- Docker rm -f: stopt en verwijderd een container (de container-id moet worden meegegeven)
 
 _2 voorbeelden van een container in detached mode_
 
