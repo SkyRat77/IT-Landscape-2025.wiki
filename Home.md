@@ -90,7 +90,7 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 
 ![image](https://github.com/user-attachments/assets/542a1396-150f-4ca3-b913-a5b3856d210b)
 
-- Dit gaat een container aanmaken van drupal. In deze instantie is dat met poort 80:80 op localhost
+- Dit gaat een container aanmaken van drupal. In deze instantie is dat met poort 8080:80 op localhost
 
 ![image](https://github.com/user-attachments/assets/be882f2e-aec2-4aa9-97b3-5fd96bbf3e12)
 
