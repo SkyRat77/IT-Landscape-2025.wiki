@@ -82,5 +82,8 @@ _Voorbeeld yml_
 
 ## CMS (Content Management System)
 ### Inleiding
+- Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueert
+onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
+NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal voor hun websites.
 ### Opstart/Instructies
 ### Zelfgemaakte CV
