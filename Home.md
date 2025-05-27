@@ -14,6 +14,35 @@ Een Docker-image kan vervolgens worden gestart. Een gestarte image staat dan bek
 ### Docker Container
 - Docker-containers zijn draagbare, uitvoerbare eenheden die gebaseerd zijn op Docker-images. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is om een ​​specifieke applicatie te draaien, inclusief de runtime, bestanden en resources.
 ### Installatie
+- Docker heeft installatie-instructies gemaakt voor [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/) en [Linux](https://docs.docker.com/desktop/install/linux-install/) voor het geval dat er problemen zijn met de installatie.
+
+- Download de Docker desktop variant voor jouw besturingssysteem [hier](https://www.docker.com/products/docker-desktop/), let op dat je de juiste versie neemt!
+
+_! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet voor iedereen._
+
+![Docker](https://github.com/user-attachments/assets/fe324bac-d58a-409e-a1d3-e542bf98e61e)
+
+- Rechts klik op het gedownloade installatiebestand en laat de file open als administrator
+
+![image](https://github.com/user-attachments/assets/3c9725ce-3b25-4f5e-b2ad-be5e13b0b235)
+
+- klik op OK om verder de gaan
+
+![Docker_wininstall1](https://github.com/user-attachments/assets/81f0886f-3596-4753-ad54-f5f3057bcd49)
+
+- De uit-pakking en installatie word nu uitgevoerd
+
+![Docker_wininstall2](https://github.com/user-attachments/assets/36e08cc1-4afe-48ab-90eb-7ec39490519f)
+
+- klik nu op "close and restart" om de installatie te voltooien.
+
+![Docker_wininstall3](https://github.com/user-attachments/assets/f3567378-208c-444d-ae96-bbb730468581)
+
+- nu moeten de settings worden gekozen, het is best de recommended settings te gebruiken.
+- druk daarna op "Finish" om te installatie volledig te voltooien.
+
+![Docker_wininstall4](https://github.com/user-attachments/assets/6d7cb626-c9c6-4603-83d9-de1eb8d44c60)
+
 ### Basiscommando's
 ### Dockerfile
 - Een Dockerfile is een tekstbestand met instructies voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de image te maken die nodig is om de applicatie in een container uit te voeren.
