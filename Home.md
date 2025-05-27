@@ -86,4 +86,17 @@ _Voorbeeld yml_
 onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
 NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal voor hun websites.
 ### Opstart/Instructies
+- Open een command prompt en typ deze code in `docker run --name some-drupal -p 8080:80 -d drupal`
+
+![image](https://github.com/user-attachments/assets/542a1396-150f-4ca3-b913-a5b3856d210b)
+
+- Dit gaat een container aanmaken van drupal. In deze instantie is dat met poort 80:80 op localhost
+
+![image](https://github.com/user-attachments/assets/be882f2e-aec2-4aa9-97b3-5fd96bbf3e12)
+
+- Dan moet er nog een database worden aangemaakt, in dit geval is het een MySQL database.
+- In de command prompt typ je deze code
+
+![image](https://github.com/user-attachments/assets/5e8b1b9a-77bb-42dd-af29-3bc5cc7f23bb)
+
 ### Zelfgemaakte CV
