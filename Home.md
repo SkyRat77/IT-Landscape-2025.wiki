@@ -44,6 +44,18 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 ![Docker_wininstall4](https://github.com/user-attachments/assets/6d7cb626-c9c6-4603-83d9-de1eb8d44c60)
 
 ### Basiscommando's
+- Docker build: Het aanmaken van een nieuw image.
+- Docker start: Starten van een bestaand container.
+- Docker run: Maakt een nieuw container aan en start het op.
+- -d: opent in detached mode (in de achtergrond)
+- -p: De poort die word gebruikt, bv. -p80:80.
+
+_2 voorbeelden van een container in detached mode_
+
+`Docker run -d -p 80:80 docker/getting-started`
+
+![Command Prompt](https://github.com/user-attachments/assets/be847c9e-a57c-4b69-8844-bf861e78f007)
+
 ### Dockerfile
 - Een Dockerfile is een tekstbestand met instructies voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de image te maken die nodig is om de applicatie in een container uit te voeren.
 
