@@ -79,5 +79,3 @@ _YAML link gaat naar de Engelstalige pagina, de Nederlandstalige pagina is gebre
 _Voorbeeld yml_
 
 ![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/d83baae9-05e2-45c9-a710-caa4ddb5d798)
-
-## CMS (Content Management System)
