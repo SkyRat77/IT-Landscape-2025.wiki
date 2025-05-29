@@ -102,8 +102,8 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 ### Zelfgemaakte CV
 ## Databases
 ### MongoDB
-- MongoDB is een NoSQL open-source cross-platform document-georiënteerd databaseprogramma dat gratis kan worden gedownload.
-- Ontwikkeld door 10gen (nu MongoDB Inc.) in 2007 als component voor een gepland product, in 2009 is het bedrijf over gegaan naar een open-source development model.
+- MongoDB is een [NoSQL](https://nl.wikipedia.org/wiki/NoSQL) open-source cross-platform document-georiënteerd databaseprogramma dat gratis kan worden gedownload.
+- Ontwikkeld door 10gen (nu [MongoDB Inc.](https://en.wikipedia.org/wiki/MongoDB_Inc.)) in 2007 als component voor een gepland product, in 2009 is het bedrijf over gegaan naar een open-source development model.
 - MongoDB is door een aantal grote websites en diensten, waaronder MetLife, Barclays, ADP, UPS, Viacom en de New York Times, als backend-software geadopteerd.
 ### Installatie
 ### Beheer
