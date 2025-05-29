@@ -110,6 +110,8 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 ## CI/CD
 ### Inleiding
 - CI/CD: Continue integratie en continue levering (Continuous integration and continuous delivery/deployment).
-- CI/CD is een manier om software te ontwikkelen, waarbij de developers frequent hun code gaan committeren naar een centrale code repository.
+- Continue integratie automatiseert het proces van het bouwen, testen en verpakken van de code zodra deze door de developers is vastgelegd in de coderepository. Zodra de CI-stap is voltooid, wordt de code geïmplementeerd in de testomgeving, waar deze verder wordt getest via automatisering.
+Uiteindelijk wordt het geïmplementeerd in de productieomgeving voor de definitieve release van het product.
+Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken we over Continuous delivery anders als het geautomatiseerd word is het Continuous deployment.
 ### Opzet
 ## Extra info
