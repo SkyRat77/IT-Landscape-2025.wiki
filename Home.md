@@ -100,6 +100,9 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 ![image](https://github.com/user-attachments/assets/ae0cfb26-7be6-431d-b344-50544224e4e5)
 
 ### Zelfgemaakte CV
+
+***
+
 ## Databases
 ### MongoDB
 - MongoDB is een [NoSQL](https://nl.wikipedia.org/wiki/NoSQL) open-source cross-platform document-georiënteerd databaseprogramma dat gratis kan worden gedownload.
@@ -108,6 +111,9 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 ### Installatie
 - Zorg ervoor dat docker desktop geïnstalleerd is. zie [Docker](https://github.com/SkyRat77/IT-Landscape-2025/wiki/#docker)
 ### Beheer
+
+***
+
 ## CI/CD
 ### Inleiding
 - CI/CD: Continue integratie en continue levering (Continuous integration and continuous delivery/deployment).
@@ -115,4 +121,7 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 Uiteindelijk wordt het geïmplementeerd in de productieomgeving voor de definitieve release van het product.
 Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken we over Continuous delivery anders als het geautomatiseerd word is het Continuous deployment.
 ### Opzet
+
+***
+
 ## Extra info
