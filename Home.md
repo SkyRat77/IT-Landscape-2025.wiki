@@ -109,5 +109,7 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 ### Beheer
 ## CI/CD
 ### Inleiding
+- CI/CD: Continue integratie en continue levering (Continuous integration and continuous delivery/deployment).
+- CI/CD is een manier om software te ontwikkelen, waarbij de developers frequent hun code gaan committeren naar een centrale code repository.
 ### Opzet
 ## Extra info
