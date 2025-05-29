@@ -124,6 +124,10 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 
 ![image](https://github.com/user-attachments/assets/b4f0bced-3e92-4d2d-ad8b-f05a75ef55ca)
 
+- als dit gedaan is druk je op de container en ga je naar EXEC en vul je de volgende code in
+
+![image](https://github.com/user-attachments/assets/b33f9bfb-6e21-49ba-af67-473eab7277de)
+
 ### Beheer
 
 ***
