@@ -106,7 +106,7 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 - Ontwikkeld door 10gen (nu [MongoDB Inc.](https://en.wikipedia.org/wiki/MongoDB_Inc.)) in 2007 als component voor een gepland product, in 2009 is het bedrijf over gegaan naar een open-source development model.
 - MongoDB is door een aantal grote websites en diensten, waaronder MetLife, Barclays, ADP, UPS, Viacom en de New York Times, als backend-software geadopteerd.
 ### Installatie
-- Zorg ervoor dat docker desktop geïnstalleerd is. zie [Docker]()
+- Zorg ervoor dat docker desktop geïnstalleerd is. zie [Docker](https://github.com/SkyRat77/IT-Landscape-2025/wiki/#docker)
 ### Beheer
 ## CI/CD
 ### Inleiding
