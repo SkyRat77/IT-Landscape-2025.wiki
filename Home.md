@@ -110,6 +110,20 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 - MongoDB is door een aantal grote websites en diensten, waaronder MetLife, Barclays, ADP, UPS, Viacom en de New York Times, als backend-software geadopteerd.
 ### Installatie
 - Zorg ervoor dat docker desktop geïnstalleerd is. zie [Docker](https://github.com/SkyRat77/IT-Landscape-2025/wiki/#docker)
+- Maak een compose file aan.
+
+![image](https://github.com/user-attachments/assets/8bf44501-23a1-48ce-9154-6f7eed28888d)
+
+- Sla het bestand op als docker-compose.yml
+
+![image](https://github.com/user-attachments/assets/e98468c5-d04e-42d1-9bb5-6055ceacafcc)
+
+- in command prompt typ je deze code
+
+![image](https://github.com/user-attachments/assets/fdd399a1-74b6-4790-94a9-8da8f315491b)
+
+![image](https://github.com/user-attachments/assets/b4f0bced-3e92-4d2d-ad8b-f05a75ef55ca)
+
 ### Beheer
 
 ***
