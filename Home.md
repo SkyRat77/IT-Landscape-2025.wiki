@@ -97,7 +97,7 @@ NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal vo
 - Dan moet er nog een database worden aangemaakt, in dit geval is het een MySQL database.
 - In de command prompt typ je deze code
 
-![image](https://github.com/user-attachments/assets/5e8b1b9a-77bb-42dd-af29-3bc5cc7f23bb)
+![image](https://github.com/user-attachments/assets/ae0cfb26-7be6-431d-b344-50544224e4e5)
 
 ### Zelfgemaakte CV
 ## Databases
