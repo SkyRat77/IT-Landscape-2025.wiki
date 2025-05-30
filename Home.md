@@ -86,18 +86,19 @@ _Voorbeeld yml_
 onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
 NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal voor hun websites.
 ### Opstart/Instructies
-- Open een command prompt en typ deze code in `docker run --name some-drupal -p 8080:80 -d drupal`
+- Zorg ervoor dat docker gedownload is en dat je docker compose hebt.
+- Maak een docker compose file aan via bv. notepad.
 
-![image](https://github.com/user-attachments/assets/542a1396-150f-4ca3-b913-a5b3856d210b)
+![image](https://github.com/user-attachments/assets/64f979c5-2b62-46b9-b2da-684be41bdd9e)
 
-- Dit gaat een container aanmaken van drupal. In deze instantie is dat met poort 8080:80 op localhost
+- Sla deze file op als docker-compose.yml
+- Open een command prompt en voer onderstaande code in
 
-![image](https://github.com/user-attachments/assets/be882f2e-aec2-4aa9-97b3-5fd96bbf3e12)
+![image](https://github.com/user-attachments/assets/e112898a-8f06-4d96-987c-56a8ccd7fbbe)
 
-- Dan moet er nog een database worden aangemaakt, in dit geval is het een MySQL database.
-- In de command prompt typ je deze code
+![image](https://github.com/user-attachments/assets/817e3e6c-c4c2-4314-a6a3-254b82c7eae5)
 
-![image](https://github.com/user-attachments/assets/ae0cfb26-7be6-431d-b344-50544224e4e5)
+![image](https://github.com/user-attachments/assets/fdf49138-df36-4ab5-9167-324dae5569c8)
 
 ### Zelfgemaakte CV
 
