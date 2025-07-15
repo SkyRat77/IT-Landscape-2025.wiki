@@ -3,6 +3,8 @@
 ## Docker
 ### Inleiding
 - Docker is een open-source platform waarop men gemakkelijk containers kan opbouwen, delen en opstarten.
+- Het is een reeks Platform as a Service ([PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)) producten die gebruik maken van
+virtualisatie op [OS-niveau](https://en.wikipedia.org/wiki/OS-level_virtualization) om software in pakketten te leveren.
 - Docker-containers kunnen gemakkelijk worden opgestart op een apparaat met docker geïnstalleerd ongeacht de onderliggende infrastructuur.
 - Docker-containers moeten eerst worden gemaakt voordat ze gebruikt kunnen worden.
 Dit kan worden gedaan door gebruik te maken van een dockerfile. Dit bestand bevat instructies om een ​​image te bouwen.
