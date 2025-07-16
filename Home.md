@@ -6,7 +6,7 @@
 - Het is een reeks Platform as a Service ([PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)) producten die gebruik maken van
 virtualisatie op [OS-niveau](https://en.wikipedia.org/wiki/OS-level_virtualization) om software in pakketten te leveren.
 - Docker debuteerde publiek voor het eerst in Santa Clara op PyCon in 2013
-- Docker Inc (vroeger dotCloud Inc) was opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl tijdens de tijdens de Y Combinator startup incubatorgroep in de zomer van 2010, en werd gelanceerd in 2011.
+- Docker Inc (vroeger dotCloud Inc) was opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl tijdens de Y Combinator startup incubatorgroep in de zomer van 2010, en werd gelanceerd in 2011.
 In 2013 werd het bedrijf hernoemd naar Docker Inc.
 - Docker-containers kunnen gemakkelijk worden opgestart op een apparaat met docker geïnstalleerd ongeacht de onderliggende infrastructuur.
 - Docker-containers moeten eerst worden gemaakt voordat ze gebruikt kunnen worden.
