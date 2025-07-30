@@ -52,13 +52,18 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 - Docker build: Het aanmaken van een nieuw image.
 - Docker start: Starten van een bestaand container.
 - Docker run: Maakt een nieuw container aan en start het op.
-- -d: opent in detached mode (in de achtergrond)
+- -d: opent in detached mode (in de achtergrond).
 - -p: De poort die word gebruikt, bv. -p80:80.
-- Docker ps: toont alle containers die aan het runnen zijn
-- Docker ps --all: toont alle containers, ook die dat niet runnen.
-- Docker stop: stopt de container (de container-id moet worden meegegeven)
-- Docker rm: verwijderd een container (de container-id moet worden meegegeven, werkt alleen met gestopte containers)
-- Docker rm -f: stopt en verwijderd een container (de container-id moet worden meegegeven)
+- Docker version: toont welke versie van docker op jouw apparaat staat.
+- Docker images: Geeft een lijst van al de docker images.
+- Docker pull: haalt een image of een repository op uit een register.
+- Docker push: Brengt een image of repository naar een register.
+- Docker ps: toont alle containers die aan het runnen zijn.
+- Docker ps -a: toont alle containers, ook die dat niet runnen.
+- Docker stop: stopt de container (de container-id moet worden meegegeven).
+- Docker rm: verwijderd een container (de container-id moet worden meegegeven, werkt alleen met gestopte containers).
+- Docker rm -f: stopt en verwijderd een container (de container-id moet worden meegegeven).
+- Docker rmi: verwijderd een image.
 
 _2 voorbeelden van een container in detached mode_
 
