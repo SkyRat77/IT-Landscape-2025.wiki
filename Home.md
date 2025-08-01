@@ -74,6 +74,9 @@ _2 voorbeelden van een container in detached mode_
 
 ### Dockerfile
 - Een Dockerfile is een tekstbestand met instructies voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de image te maken die nodig is om de applicatie in een container uit te voeren.
+- Een Dockerfile vormt de basis van moderne containerisatie, waardoor ontwikkelaars containerimages met precisie en herhaalbaarheid kunnen definiëren, bouwen en beheren.
+- Dockerfile gebruikt [CLI](https://nl.wikipedia.org/wiki/Command-line-interface) commando's om de creatie van de image te automatiseren.
+- Dockerfile kan overal worden gebruikt waar docker word ondersteunt waardoor het makkelijk is om een programma op meerdere toestellen te hebben.
 
 _Voorbeeld Dockerfile_
 ***
