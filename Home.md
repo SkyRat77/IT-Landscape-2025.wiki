@@ -87,6 +87,8 @@ _Voorbeeld Dockerfile_
 - Docker compose is een tool waarmee men simpel multi-container aplicaties kan aanmaken en beheren door het gebruik van een YAML-config file.
 Met Docker Compose kunnen verschillende services, netwerkinstellingen, volumes en andere configuratie-opties worden gespecificeerd, waardoor het eenvoudiger wordt om complexe applicatiestacks te bouwen en te implementeren.
 - docker-compose.yml: is een [YAML](https://en.wikipedia.org/wiki/YAML) configuratie bestand dat de services, netwerk settings, volumes en andere configuratie opties van jouw applicaties definieert.
+- Compose is een declaratief hulpmiddel dat moet worden gedefinieerd en dan kan worden gebruikt.
+- Veranderingen aan jouw docker compose kunnen worden opgeslagen door `docker compose up` te gebruiken.
 
 _YAML link gaat naar de Engelstalige pagina, de Nederlandstalige pagina is gebrekkig aan informatie zie: [YAML](https://nl.wikipedia.org/wiki/YAML)_
 
