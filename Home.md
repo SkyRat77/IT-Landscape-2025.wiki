@@ -102,6 +102,7 @@ _Voorbeeld yml_
 onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
 - NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal voor hun websites.
 
+
 ### Opstart/Instructies
 - Zorg ervoor dat docker gedownload is en dat je docker compose hebt.
 - Maak een docker compose file aan via bv. notepad.
