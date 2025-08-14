@@ -127,8 +127,10 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 ## Databases
 ### MongoDB
 - MongoDB is een [NoSQL](https://nl.wikipedia.org/wiki/NoSQL) open-source cross-platform document-georiënteerd databaseprogramma dat gratis kan worden gedownload.
-- Ontwikkeld door 10gen (nu [MongoDB Inc.](https://en.wikipedia.org/wiki/MongoDB_Inc.)) in 2007 als component voor een gepland product, in 2009 is het bedrijf over gegaan naar een open-source development model.
+- Ontwikkeld door 10gen (nu [MongoDB Inc.](https://en.wikipedia.org/wiki/MongoDB_Inc.)) in 2007 als component voor een gepland PaaS product, in 2009 is het bedrijf over gegaan naar een open-source development model.
 - MongoDB is door een aantal grote websites en diensten, waaronder MetLife, Barclays, ADP, UPS, Viacom en de New York Times, als backend-software geadopteerd.
+- Sinds mei 2025 is MongoDB de vijfde meest populaire database software
+
 ### Installatie
 - Zorg ervoor dat docker desktop geïnstalleerd is. zie [Docker](https://github.com/SkyRat77/IT-Landscape-2025/wiki/#docker)
 - Maak een compose file aan.
@@ -159,8 +161,7 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 - Continue integratie automatiseert het proces van het bouwen, testen en verpakken van de code zodra deze door de developers is vastgelegd in de coderepository. Zodra de CI-stap is voltooid, wordt de code geïmplementeerd in de testomgeving, waar deze verder wordt getest via automatisering.
 Uiteindelijk wordt het geïmplementeerd in de productieomgeving voor de definitieve release van het product.
 Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken we over Continuous delivery anders als het geautomatiseerd word is het Continuous deployment.
+
 ### Opzet
 
 ***
-
-## Extra info
