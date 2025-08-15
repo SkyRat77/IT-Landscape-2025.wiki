@@ -104,6 +104,7 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 - Drupal werd in 2001 een open-source project.
 - De interesse voor Drupal kreeg een aanzienlijke boost in 2003 toen het hielp bij het bouwen van "DeanSpace" voor Howard Dean, een van de kandidaten in de primaire campagne van de Amerikaanse Democratische Partij voor de Amerikaanse presidentsverkiezingen van 2004.
 - De Ucll website en het Ucll intranet zijn ook gemaakt op drupal.
+- Drupal is gebaseerd op het Presentation Abstraction Control ([PAC](https://en.wikipedia.org/wiki/Presentation%E2%80%93abstraction%E2%80%93control)) architectuur.
 
 ### Opstart/Instructies
 - Zorg ervoor dat docker gedownload is en dat je docker compose hebt.
