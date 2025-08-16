@@ -183,4 +183,7 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 
 ### Opzet
 
+<img alt="Screenshot 2025-08-16 163954" src="https://github.com/user-attachments/assets/62b4c664-809d-43f5-8f99-a188b9e19099" />
+
+
 ***
