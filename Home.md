@@ -154,6 +154,19 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 
 ### Beheer
 
+- Om jouw mongoDb te beheren kun je best [MongoDB Compass](https://www.mongodb.com/products/tools/compass) Installeren.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c4d17ba0-dc56-44f3-ad02-e20dd426ee5c" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/1517ea4a-79ae-4306-aedd-3e9ce7fd8bd1" />
+
+- Na het downloaden van de installer volg je de installatie instructies.
+- Open MongoDB Compass en zorg ervoor dat het aan het runnen is op Docker.
+
+<img alt="image" src="https://github.com/user-attachments/assets/42647586-aa67-4f79-9714-8235eee8c30c" />
+
+- Nu kan je jouw MongoDB volledig beheren
+
 ***
 
 ## CI/CD
