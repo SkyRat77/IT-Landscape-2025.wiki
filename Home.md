@@ -186,7 +186,8 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 - Zorg ervoor dat je een project hebt met een Dockerfile in en andere files die nodig zijn om een docker build te doen.
 - 
 
-<img alt="Screenshot 2025-08-16 163954" src="https://github.com/user-attachments/assets/62b4c664-809d-43f5-8f99-a188b9e19099" />
+<img alt="image" src="https://github.com/user-attachments/assets/62b4c664-809d-43f5-8f99-a188b9e19099" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/53afeee9-500f-40b7-a584-b479269f2b7b" />
 
 ***
