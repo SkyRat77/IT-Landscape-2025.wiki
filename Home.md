@@ -121,6 +121,8 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 
 ![image](https://github.com/user-attachments/assets/5790a605-1805-4f5c-9fea-a4387308bf7b)
 
+- Drupal kan ook worden geïnstalleerd via Docker Desktop
+
 ### Zelfgemaakte CV
 
 ***
