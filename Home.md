@@ -190,4 +190,7 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 
 <img alt="image" src="https://github.com/user-attachments/assets/53afeee9-500f-40b7-a584-b479269f2b7b" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/74b18641-d896-4f34-824d-b50f9d37dbdc" />
+
+
 ***
