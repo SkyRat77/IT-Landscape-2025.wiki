@@ -165,6 +165,9 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 
 <img alt="image" src="https://github.com/user-attachments/assets/42647586-aa67-4f79-9714-8235eee8c30c" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/a774b0c9-76b5-48d1-9270-903c056464e4" />
+
+
 - Nu kan je jouw MongoDB volledig beheren
 
 ***
