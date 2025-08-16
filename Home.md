@@ -184,7 +184,7 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 ### Opzet
 
 - Zorg ervoor dat je een project hebt met een Dockerfile in en andere files die nodig zijn om een docker build te doen.
-- 
+- onderstaand document voert actions uit.
 
 <img alt="image" src="https://github.com/user-attachments/assets/62b4c664-809d-43f5-8f99-a188b9e19099" />
 
