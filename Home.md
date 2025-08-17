@@ -69,6 +69,7 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 - Docker rm -f: stopt en verwijderd een container (de container-id moet worden meegegeven).
 - Docker rmi: verwijderd een image.
 - Docker commit: maakt een nieuwe image van de veranderingen in de container.
+- Docker exec: start een nieuw commando in een opgestarte container.
 
 _2 voorbeelden van een container in detached mode_
 
