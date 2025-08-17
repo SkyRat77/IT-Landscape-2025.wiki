@@ -85,6 +85,12 @@ _2 voorbeelden van een container in detached mode_
 
 _Voorbeeld Dockerfile_
 
+***
+
+![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
+
+***
+
 - FROM: Dit specificeert de base image die de build zal uitbreiden
 - WORKDIR: Deze instructie specificeert de "Working Directory" of het pad in de afbeelding waar bestanden worden gekopieerd en commando's worden uitgevoerd.
 - COPY: Deze instructie vertelt de builder om bestanden van de host te kopiëren en in de container image te plaatsen.
@@ -93,8 +99,6 @@ _Voorbeeld Dockerfile_
 
 ***
 
-![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
-***
 ### Docker compose
 - Docker compose is een tool waarmee men simpel multi-container aplicaties kan aanmaken en beheren door het gebruik van een YAML-config file.
 Met Docker Compose kunnen verschillende services, netwerkinstellingen, volumes en andere configuratie-opties worden gespecificeerd, waardoor het eenvoudiger wordt om complexe applicatiestacks te bouwen en te implementeren.
@@ -154,6 +158,7 @@ Hulpbronnen: [the Docker Community Slack⁠](https://dockr.ly/comm-slack), [Serv
 ## Databases
 ### MongoDB
 - MongoDB is een [NoSQL](https://nl.wikipedia.org/wiki/NoSQL) open-source cross-platform document-georiënteerd databaseprogramma dat gratis kan worden gedownload.
+- NoSQL-databases zoals MongoDB kunnen ongestructureerde of semi-gestructureerde gegevens opslaan zonder een vooraf gedefinieerd schema, waardoor ze aanpasbaar zijn aan snelle ontwikkelingen en veranderingen.
 - Ontwikkeld door 10gen (nu [MongoDB Inc.](https://en.wikipedia.org/wiki/MongoDB_Inc.)) in 2007 als component voor een gepland PaaS product, in 2009 is het bedrijf over gegaan naar een open-source development model.
 - MongoDB is door een aantal grote websites en diensten, waaronder MetLife, Barclays, ADP, UPS, Viacom en de New York Times, als backend-software geadopteerd.
 - Sinds mei 2025 is MongoDB de vijfde meest populaire database software
