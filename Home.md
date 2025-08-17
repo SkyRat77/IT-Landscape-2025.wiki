@@ -146,7 +146,8 @@ _Voorbeeld yml_
 ### Drupal
 - Drupal werd gekozen omdat het bekend staat voor robuustheid en ideaal is voor complexe websites.
 - Openbare aankondigingen van het Drupal security team worden gedaan wanneer de dreiging is aangepakt en er een beveiligde versie beschikbaar is, en om paniek te vermijden vragen ze om mogelijke dreigingen direct naar het security team te sturen en het confidentieel te houden.
-
+-Uit de drie keuzes voor CMS, sprak drupal mij het meest aan. Drupal heeft ook een heel groot aanbod aan documentatie om ontwikkelaars te helpen.
+Buiten de meer technische argumenten, mag een beetje chauvinisme ook wel, gezien de originele ontwikkelaar een belg is.
 ### Inleiding
 - Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueerd
 onder het GNU General Public License. Het word gebruikt in 0,8-1,2% van alle websites in de wereld. 
@@ -259,6 +260,6 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 
 ***
 
-Extra Bronnen: https://www.knowledgehut.com/blog/devops/why-use-docker, https://docs.docker.com/, https://new.drupal.org/home
+Extra Bronnen: https://www.knowledgehut.com/blog/devops/why-use-docker, https://docs.docker.com/, https://new.drupal.org/home, https://en.wikipedia.org/wiki/Platform_as_a_service, https://en.wikipedia.org/wiki/OS-level_virtualization, https://docs.docker.com/desktop/install/mac-install/, https://docs.docker.com/desktop/install/windows-install/, https://docs.docker.com/desktop/install/linux-install/, https://www.docker.com/products/docker-desktop/, https://nl.wikipedia.org/wiki/Command-line-interface, https://en.wikipedia.org/wiki/YAML, https://nl.wikipedia.org/wiki/YAML, https://themeisle.com/blog/cms-market-share/, https://en.wikipedia.org/wiki/MySQL, https://en.wikipedia.org/wiki/PostgreSQL, https://en.wikipedia.org/wiki/Digital_public_goods, https://en.wikipedia.org/wiki/Presentation%E2%80%93abstraction%E2%80%93control, https://dockr.ly/comm-slack, https://serverfault.com/help/on-topic, https://unix.stackexchange.com/help/on-topic, https://stackoverflow.com/help/on-topic, https://nl.wikipedia.org/wiki/NoSQL, https://en.wikipedia.org/wiki/MongoDB_Inc, https://www.mongodb.com/docs/manual/reference/command/
 
 ***
