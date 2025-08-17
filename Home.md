@@ -9,7 +9,6 @@
 1. Scaling: gemakkelijk om meerdere containers te maken.
 1. Portability
 1. Eenvoudige configuratie
-1. Isolatie
 1. Controle over resources
 - Het is een reeks Platform as a Service ([PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)) producten die gebruik maken van
 virtualisatie op [OS-niveau](https://en.wikipedia.org/wiki/OS-level_virtualization) om software in pakketten te leveren.
