@@ -108,7 +108,8 @@ _Voorbeeld yml_
 
 ### Inleiding
 - Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueerd
-onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
+onder het GNU General Public License. Het word gebruikt in 0,8-1,2% van alle websites in de wereld. 
+_(https://themeisle.com/blog/cms-market-share/)_
 
 - Drupal draait op Linux, Windows ,macOS en elk ander platform dat Apache,IIS, NGinx en PHP ondersteund.
 - Toegang tot een database zoals [MySQL](https://en.wikipedia.org/wiki/MySQL) of [PostgreSQL](https://en.wikipedia.org/wiki/PostgreSQL)is nodig om drupal te kunnen gebruiken.
@@ -168,6 +169,10 @@ Hulpbronnen: [the Docker Community Slack⁠](https://dockr.ly/comm-slack), [Serv
 - als dit gedaan is druk je op de container en ga je naar EXEC en vul je de volgende code in
 
 ![image](https://github.com/user-attachments/assets/b33f9bfb-6e21-49ba-af67-473eab7277de)
+
+### Commando's
+
+`mongosh "mongodb://localhost:27017"` 
 
 ### Beheer
 
