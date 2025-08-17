@@ -84,6 +84,13 @@ _2 voorbeelden van een container in detached mode_
 - Dockerfile kan overal worden gebruikt waar docker word ondersteunt waardoor het makkelijk is om een programma op meerdere toestellen te hebben.
 
 _Voorbeeld Dockerfile_
+
+- FROM: Dit specificeert de base image die de build zal uitbreiden
+- WORKDIR: Deze instructie specificeert de "Working Directory" of het pad in de afbeelding waar bestanden worden gekopieerd en commando's worden uitgevoerd.
+- COPY: Deze instructie vertelt de builder om bestanden van de host te kopiëren en in de container image te plaatsen.
+- RUN: Met deze instructie wordt de builder verteld om de opgegeven opdracht uit te voeren.
+- CMD: Met deze instructie wordt de standaard commando ingesteld die een container met deze image zal uitvoeren.
+
 ***
 
 ![Dockerfile - Docker - Visual Studio Code](https://github.com/user-attachments/assets/0a6ba731-3455-433d-bb56-4a0eda139c2f)
