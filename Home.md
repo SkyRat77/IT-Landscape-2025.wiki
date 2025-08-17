@@ -5,11 +5,11 @@
 - Docker is een open-source platform waarop men gemakkelijk containers kan opbouwen, delen en opstarten.
 - Voordelen van Docker zijn:
 1. Consistent en geïsoleerd: Elke container zijn volledig self-contained.
-1. Efficiency
+1. Efficiency: Docker containers zijn sneller om op te starten dan virtuele machines.
 1. Scaling: gemakkelijk om meerdere containers te maken.
-1. Portability
-1. Eenvoudige configuratie
-1. Controle over resources
+1. Portability: Docker containers kunnen op elk platform runnen waarop dat docker staat geïnstalleerd.
+1. Eenvoudige configuratie: Docker zorgt er altijd voor dat je de juiste versie hebt van wat je nodig hebt.
+1. Controle over resources: De containers hebben minder resources nodig dan virtuele machines.
 - Het is een reeks Platform as a Service ([PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)) producten die gebruik maken van
 virtualisatie op [OS-niveau](https://en.wikipedia.org/wiki/OS-level_virtualization) om software in pakketten te leveren.
 - Docker debuteerde publiek voor het eerst in Santa Clara op PyCon in 2013
