@@ -52,6 +52,10 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 - Docker build: Het aanmaken van een nieuw image.
 - Docker start: Starten van een bestaand container.
 - Docker run: Maakt een nieuw container aan en start het op.
+<img alt="image" src="https://github.com/user-attachments/assets/6da4fc6a-1a19-427e-9cf8-01f9e6cea5ff" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/cbe402af-5592-4fec-b53c-2906f47db721" />
+
 - -d: opent in detached mode (in de achtergrond).
 - -p: De poort die word gebruikt, bv. -p80:80.
 - Docker version: toont welke versie van docker op jouw apparaat staat.
@@ -100,6 +104,12 @@ _Voorbeeld yml_
 ### Inleiding
 - Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueerd
 onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
+
+- Drupal draait op Linux, Windows ,macOS en elk ander platform dat Apache,IIS, NGinx en PHP ondersteund.
+- Toegang tot een database zoals [MySQL](https://en.wikipedia.org/wiki/MySQL) of [PostgreSQL](https://en.wikipedia.org/wiki/PostgreSQL)is nodig om drupal te kunnen gebruiken.
+- De basis van Drupal wordt Drupal Core genoemd waarin al de basis behoeftes van een CMS staan.
+
+- Drupal is officieel erkend als een [Digital public good](https://en.wikipedia.org/wiki/Digital_public_goods).
 - NASA, Nokia, UNICEF, De Olympische spelen en Het Smithsonian gebruiken Drupal voor hun websites.
 - Drupal werd in 2001 een open-source project.
 - De interesse voor Drupal kreeg een aanzienlijke boost in 2003 toen het hielp bij het bouwen van "DeanSpace" voor Howard Dean, een van de kandidaten in de primaire campagne van de Amerikaanse Democratische Partij voor de Amerikaanse presidentsverkiezingen van 2004.
