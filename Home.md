@@ -18,6 +18,10 @@ Een Docker-image kan vervolgens worden gestart. Een gestarte image staat dan bek
 - Images bevatten de applicatiecode, runtime, bibliotheken, dependencies en andere configuratiebestanden die nodig zijn om een ​​applicatie te draaien.
 ### Docker Container
 - Docker-containers zijn draagbare, uitvoerbare eenheden die gebaseerd zijn op Docker-images. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is om een ​​specifieke applicatie te draaien, inclusief de runtime, bestanden en resources.
+### Installatie Prerequisites
+- Windows: Windows Subsystem for Linux (WSL 2).
+- macOS: macOS 10.14 of latere versies.
+- Linux: 64-bit versie van Ubuntu (16.04) of later
 ### Installatie
 - Docker heeft installatie-instructies gemaakt voor [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/) en [Linux](https://docs.docker.com/desktop/install/linux-install/) voor het geval dat er problemen zijn met de installatie.
 
