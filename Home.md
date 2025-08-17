@@ -101,6 +101,10 @@ _Voorbeeld yml_
 ![Docker-compose yml - Docker - Visual Studio Code](https://github.com/user-attachments/assets/d83baae9-05e2-45c9-a710-caa4ddb5d798)
 
 ## CMS (Content Management System)
+
+### Drupal
+- Drupal werd gekozen omdat het bekend staat voor robuustheid en ideaal is voor complexe websites.
+
 ### Inleiding
 - Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueerd
 onder het GNU General Public License. Het word gebruikt in 2.1% van alle websites in de wereld.
@@ -133,7 +137,7 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 
 - Drupal kan ook worden geïnstalleerd via Docker Desktop
 
-### Zelfgemaakte CV
+Hulpbronnen: [the Docker Community Slack⁠](https://dockr.ly/comm-slack), [Server Fault⁠](https://serverfault.com/help/on-topic), [Unix & Linux⁠](https://unix.stackexchange.com/help/on-topic), or [Stack Overflow⁠](https://stackoverflow.com/help/on-topic).
 
 ***
 
@@ -182,6 +186,7 @@ onder het GNU General Public License. Het word gebruikt in 2.1% van alle website
 
 - Nu kan je jouw MongoDB volledig beheren
 
+- Hulpbron commando's [Database](https://www.mongodb.com/docs/manual/reference/command/)
 ***
 
 ## CI/CD
