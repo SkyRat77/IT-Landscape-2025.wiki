@@ -19,6 +19,7 @@ In 2013 werd het bedrijf hernoemd naar Docker Inc.
 - Docker-containers moeten eerst worden gemaakt voordat ze gebruikt kunnen worden.
 Dit kan worden gedaan door gebruik te maken van een dockerfile. Dit bestand bevat instructies om een ​​image te bouwen.
 Een Docker-image kan vervolgens worden gestart. Een gestarte image staat dan bekend als een container.
+- Docker kan tegenwoordig ook worden gebruikt om CI/CD pipelines, microservices op te zetten.
 ### Docker Image
 - Docker-images zijn read-only templates waarmee Docker-containers gemaakt kunnen worden.
 - Docker-images vormen de basis van Docker-containers.
@@ -81,10 +82,21 @@ _! Op foto had de site automatisch het besturingssysteem gevonden, dit geld niet
 - Docker rmi: verwijderd een image.
 - Docker commit: maakt een nieuwe image van de veranderingen in de container.
 - Docker exec: start een nieuw commando in een opgestarte container.
+- Docker exec -it: Docker opent een terminaltoegang tot de container, zodat je commando's kunt uitvoeren.
+- Docker logs: geeft alle vorige logs op.
+- Docker logs -f: volgt de output van de logs op.
+- Docker inspect: gedetailleerde  informatie weergeven op een of meerdere containers.
+- Docker volume ls: geeft een lijst van volumes.
+- Docker volume rm: verwijderd een of meerdere volumes.
+- Docker network ls: geeft een lijst van de netwerken.
+- Docker network create: maakt een nieuw netwerk aan.
 
 _2 voorbeelden van een container in detached mode_
 
 `Docker run -d -p 80:80 docker/getting-started`
+
+<img alt="image" src="https://github.com/user-attachments/assets/9ea55cba-36ae-4175-b220-53ddb739432a" />
+
 
 ![Command Prompt](https://github.com/user-attachments/assets/be847c9e-a57c-4b69-8844-bf861e78f007)
 
@@ -243,5 +255,9 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 
 <img alt="image" src="https://github.com/user-attachments/assets/74b18641-d896-4f34-824d-b50f9d37dbdc" />
 
+
+***
+
+Extra Bronnen: https://www.knowledgehut.com/blog/devops/why-use-docker, https://docs.docker.com/
 
 ***
