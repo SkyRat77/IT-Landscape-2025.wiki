@@ -104,6 +104,7 @@ _Voorbeeld yml_
 
 ### Drupal
 - Drupal werd gekozen omdat het bekend staat voor robuustheid en ideaal is voor complexe websites.
+- Openbare aankondigingen van het Drupal security team worden gedaan wanneer de dreiging is aangepakt en er een beveiligde versie beschikbaar is, en om paniek te vermijden vragen ze om mogelijke dreigingen direct naar het security team te sturen en het confidentieel te houden.
 
 ### Inleiding
 - Drupal: Drupal is een gratis open-source content management systeem ontwikkeld door Dries Buytaert. het is geschreven in PHP en word gedistribueerd
