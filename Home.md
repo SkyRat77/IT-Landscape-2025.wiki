@@ -161,8 +161,9 @@ _(https://themeisle.com/blog/cms-market-share/)_
 - Drupal werd in 2001 een open-source project.
 - De interesse voor Drupal kreeg een aanzienlijke boost in 2003 toen het hielp bij het bouwen van "DeanSpace" voor Howard Dean, een van de kandidaten in de primaire campagne van de Amerikaanse Democratische Partij voor de Amerikaanse presidentsverkiezingen van 2004.
 - De Ucll website en het Ucll intranet zijn ook gemaakt op drupal.
+- Drupal heeft ook modules, themas en distributies om jouw site te veranderen.
 - Drupal is gebaseerd op het Presentation Abstraction Control ([PAC](https://en.wikipedia.org/wiki/Presentation%E2%80%93abstraction%E2%80%93control)) architectuur.
-
+- Drupal bouwt voort op de beste ondersteunende technologieën uit het open source ecosysteem: Composer, Symfony, Twig, PHPUnit en PHPStan ook bevatten Drupal-releases updates voor deze systemen, waardoor je site up-to-date, stabiel en veilig blijft en profiteert van nieuwe mogelijkheden.
 ### Opstart/Instructies
 - Zorg ervoor dat docker gedownload is en dat je docker compose hebt.
 - Maak een docker compose file aan via bv. notepad.
@@ -258,6 +259,6 @@ Als de implementatie naar de productieomgeving manueel wordt gedaan dan spreken 
 
 ***
 
-Extra Bronnen: https://www.knowledgehut.com/blog/devops/why-use-docker, https://docs.docker.com/
+Extra Bronnen: https://www.knowledgehut.com/blog/devops/why-use-docker, https://docs.docker.com/, https://new.drupal.org/home
 
 ***
